@@ -21,7 +21,7 @@
  - [] Изучить основы Rust.
 ## 📫 Контакты
 
-- 📧 Email:
+- 📧 Email:github.danila.greygram@gmail.com
 
 ---
 

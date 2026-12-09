@@ -18,7 +18,8 @@
 - 🧪 [Rustlings](https://github.com/rust-lang/rustlings)
 
 ## 🎯 Мои цели
- - [] Изучить основы Rust.
+ - Изучить основы Rust.
+ - Изучить первую библиотеку
 ## 📫 Контакты
 
 - 📧 Email:github.danila.greygram@gmail.com

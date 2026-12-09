@@ -16,8 +16,6 @@
 
 - 📖 [The Rust Book](https://doc.rust-lang.org/book/)
 - 🧪 [Rustlings](https://github.com/rust-lang/rustlings)
-- ⚙️ Ownership, Borrowing, Lifetimes
-- 🧵 Async Rust
 
 ## 🎯 Мои цели
  - [] Изучить основы Rust.
